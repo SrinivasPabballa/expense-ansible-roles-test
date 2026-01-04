@@ -1,0 +1,3 @@
+BACKEND_HOST: backend.app-{{ ENVIRONMENT }}.srinivasp.online
+APP_LOCATION: /usr/share/nginx/html
+COMPONANT: frontend
